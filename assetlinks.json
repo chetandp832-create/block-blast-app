@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.chetandp832_create.twa",
+        "sha256_cert_fingerprints": ["02:CC:73:17:0E:A4:58:3E:2B:66:21:DB:FD:43:88:80:AF:64:CD:35:60:E6:52:CB:E4:87:A6:FF:11:27:2B:B7"]
+      }
+    }]
